@@ -5,941 +5,969 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-21 02:29+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/pacstall/"
+"pacstall/sv/>\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: pacstall:54 misc/scripts/checks.sh:95 misc/scripts/checks.sh:110
 msgid "'%s' must be an unsigned integer"
-msgstr ""
+msgstr "”%s” måste vara ett heltal utan tecken"
 
 #: pacstall:306 misc/scripts/build.sh:163 misc/scripts/build.sh:672
 #: misc/scripts/fetch-sources.sh:175 misc/scripts/fetch-sources.sh:791
 #: misc/scripts/fetch-sources.sh:821 misc/scripts/package-base.sh:173
 #: misc/scripts/package-base.sh:194
 msgid "Cleaning up"
-msgstr ""
+msgstr "Städar upp"
 
 #: pacstall:400
 msgid "Suggested solution(s)"
-msgstr ""
+msgstr "Föreslagna lösningar"
 
 #: pacstall:434
 msgid "Packagelist not found"
-msgstr ""
+msgstr "Paketlistan hittades inte"
 
 #: pacstall:435 pacstall:444
 msgid "Confirm that '%b' exists"
-msgstr ""
+msgstr "Bekräfta att ”%b” finns"
 
 #: pacstall:437
 msgid "Failed to download file, check your connection"
-msgstr ""
+msgstr "Det gick inte att hämta filen, kontrollera anslutningen"
 
 #: pacstall:443
 msgid "The URL cannot be found"
-msgstr ""
+msgstr "Webbadressen hittades inte"
 
 #: pacstall:451
 msgid "Failed with http code %s"
-msgstr ""
+msgstr "Misslyckades med HTTP-kod %s"
 
 #: pacstall:452
 msgid "Confirm that '%b' is accessible"
-msgstr ""
+msgstr "Bekräfta att ”%b” är åtkomligt"
 
 #: pacstall:695 misc/scripts/package.sh:397 misc/scripts/package.sh:414
 #: misc/scripts/update.sh:47
 msgid "Could not enter into %s"
-msgstr ""
+msgstr "Det gick inte att gå in i %s"
 
 #: pacstall:705
 msgid "Reading input from pipe"
-msgstr ""
+msgstr "Läser indata från röret"
 
 #: pacstall:772
 msgid "Only one command flag can be used at a time"
-msgstr ""
+msgstr "Bara en kommandoflagga kan användas åt gången"
 
 #: pacstall:817
 msgid "Pacstall is already running another instance"
-msgstr ""
+msgstr "En annan instans av Pacstall körs redan"
 
 #: pacstall:823
 msgid "The other instance has finished running, unlocking"
-msgstr ""
+msgstr "Den andra instansen har avslutats, låser upp"
 
 #: pacstall:858
 msgid "Prompts are disabled"
-msgstr ""
+msgstr "Frågor är inaktiverade"
 
 #: pacstall:865
 msgid "Package will be built and not installed"
-msgstr ""
+msgstr "Paketet byggs men installeras inte"
 
 #: pacstall:944 pacstall:1017 pacstall:1079 pacstall:1120 pacstall:1139
 #: pacstall:1319 pacstall:1379 pacstall:1407 misc/scripts/query-info.sh:28
 msgid "You failed to specify a package"
-msgstr ""
+msgstr "Du angav inget paket"
 
 #: pacstall:949
 msgid "The installation of %s was interrupted, removing files"
-msgstr ""
+msgstr "Installationen av %s avbröts, tar bort filer"
 
 #: pacstall:986 misc/scripts/package-base.sh:139
 msgid "%s does not exist"
-msgstr ""
+msgstr "%s finns inte"
 
 #: pacstall:1024
 msgid "Payload not found"
-msgstr ""
+msgstr "Nyttolasten hittades inte"
 
 #: pacstall:1037 pacstall:1084 pacstall:1124 pacstall:1252 pacstall:1329
 #: pacstall:1366
 msgid "Could not connect to the internet"
-msgstr ""
+msgstr "Det gick inte att ansluta till internet"
 
 #: pacstall:1038 pacstall:1085 pacstall:1125 pacstall:1253 pacstall:1330
 #: pacstall:1367
 msgid "Confirm that the URLs '%b' or '%b' are accessible"
-msgstr ""
+msgstr "Bekräfta att webbadresserna ”%b” eller ”%b” är åtkomliga"
 
 #: pacstall:1054 pacstall:1344 misc/scripts/upgrade.sh:301
 msgid "Failed to download the %b pacscript"
-msgstr ""
+msgstr "Det gick inte att hämta pacscript för %b"
 
 #: pacstall:1055 pacstall:1345
 msgid "Confirm that the package exists by running '%b'"
-msgstr ""
+msgstr "Bekräfta att paketet finns genom att köra ”%b”"
 
 #: pacstall:1055 pacstall:1345
 msgid "Check your internet connection"
-msgstr ""
+msgstr "Kontrollera din internetanslutning"
 
 #: pacstall:1061 misc/scripts/package-base.sh:163
 #: misc/scripts/package-base.sh:187
 msgid "Failed to install %b"
-msgstr ""
+msgstr "Det gick inte att installera %b"
 
 #: pacstall:1148
 msgid "Failed to remove %b"
-msgstr ""
+msgstr "Det gick inte att ta bort %b"
 
 #: pacstall:1171
 msgid "You failed to specify a repo to add"
-msgstr ""
+msgstr "Du angav inget arkiv att lägga till"
 
 #: pacstall:1172
 msgid "Add a repository in the following format:"
-msgstr ""
+msgstr "Lägg till ett arkiv i följande format:"
 
 #: pacstall:1172 pacstall:1195
 msgid ""
 "Consult the pacstall man page by running '%b', and searching for the term "
 "'%b'"
-msgstr ""
+msgstr "Läs Pacstalls manualsida genom att köra ”%b” och söka efter termen ”%b”"
 
 #: pacstall:1194
 msgid "You failed to specify a repo to remove"
-msgstr ""
+msgstr "Du angav inget arkiv att ta bort"
 
 #: pacstall:1195
 msgid "Remove a repository in the following format:"
-msgstr ""
+msgstr "Ta bort ett arkiv i följande format:"
 
 #: pacstall:1221
 msgid "%s is not a git repository"
-msgstr ""
+msgstr "%s är inte ett git-arkiv"
 
 #: pacstall:1258
 msgid ""
 "The repository you are trying to upgrade to contains a version of pacstall "
 "that cannot be updated from %b"
 msgstr ""
+"Arkivet du försöker uppgradera till innehåller en version av Pacstall som "
+"inte kan uppdateras från %b"
 
 #: pacstall:1259
 msgid ""
 "Visit %s for more information on how to reinstall. Most packages will also "
 "need to be reinstalled"
 msgstr ""
+"Besök %s för mer information om ominstallation. De flesta paket måste också "
+"installeras om"
 
 #: pacstall:1267
 msgid ""
 "Pacstall was installed from a %s, and cannot be updated with this command"
 msgstr ""
+"Pacstall installerades från en %s och kan inte uppdateras med det här "
+"kommandot"
 
 #: pacstall:1268
 msgid "Install the latest %b from the %b repository"
-msgstr ""
+msgstr "Installera senaste %b från arkivet %b"
 
 #: pacstall:1268
 msgid "Install the latest %b with the command '%b'"
-msgstr ""
+msgstr "Installera senaste %b med kommandot ”%b”"
 
 #: pacstall:1276 pacstall:1361
 msgid "Invalid argument '%s'"
-msgstr ""
+msgstr "Ogiltigt argument ”%s”"
 
 #: pacstall:1288
 msgid "Nothing installed yet"
-msgstr ""
+msgstr "Inget har installerats ännu"
 
 #: pacstall:1349
 msgid "%b pacscript is downloaded to %b"
-msgstr ""
+msgstr "Pacscript för %b har hämtats till %b"
 
 #: pacstall:1383 pacstall:1412 misc/scripts/query-info.sh:33
 msgid "Package is not installed"
-msgstr ""
+msgstr "Paketet är inte installerat"
 
 #: pacstall:1424
 msgid "'%b' is not a valid option, use '%b' or '%b'"
-msgstr ""
+msgstr "”%b” är inte ett giltigt alternativ, använd ”%b” eller ”%b”"
 
 #: pacstall:1447
 msgid "Keeping build files"
-msgstr ""
+msgstr "Behåller byggfilerna"
 
 #: pacstall:1452
 msgid "Skipping check() if present"
-msgstr ""
+msgstr "Hoppar över check() om den finns"
 
 #: pacstall:1457
 msgid "Downloading package entries quietly"
-msgstr ""
+msgstr "Hämtar paketposter tyst"
 
 #: pacstall:1462
 msgid "Building package without bwrap sandbox"
-msgstr ""
+msgstr "Bygger paketet utan bwrap-sandlåda"
 
 #: pacstall:1463
 msgid "Be cautious, this exposes your system to potential harm"
-msgstr ""
+msgstr "Var försiktig, detta utsätter systemet för potentiell skada"
 
 #: misc/scripts/add-repo.sh:29 misc/scripts/build.sh:41
 #: misc/scripts/search.sh:31 misc/scripts/upgrade.sh:47
 msgid "Could not find manage-repo.sh"
-msgstr ""
+msgstr "manage-repo.sh kunde inte hittas"
 
 #: misc/scripts/add-repo.sh:39 misc/scripts/add-repo.sh:47
 #: misc/scripts/add-repo.sh:55 misc/scripts/add-repo.sh:63
 #: misc/scripts/add-repo.sh:70
 msgid "Assuming that git branch is %b"
-msgstr ""
+msgstr "Antar att git-grenen är %b"
 
 #: misc/scripts/add-repo.sh:90
 msgid "Repository alias cannot be '%s'"
-msgstr ""
+msgstr "Arkivets alias får inte vara ”%s”"
 
 #: misc/scripts/add-repo.sh:93
 msgid "Repository alias cannot be a hyperlink"
-msgstr ""
+msgstr "Arkivets alias får inte vara en hyperlänk"
 
 #: misc/scripts/add-repo.sh:96
 msgid "Repository alias cannot start with '%s', '%s', or '%s'"
-msgstr ""
+msgstr "Arkivets alias får inte börja med ”%s”, ”%s” eller ”%s”"
 
 #: misc/scripts/add-repo.sh:99
 msgid "The alias %b is already in use by %b"
-msgstr ""
+msgstr "Aliaset %b används redan av %b"
 
 #: misc/scripts/add-repo.sh:104
 msgid "%b is already in the repo list, doing nothing"
-msgstr ""
+msgstr "%b finns redan i arkivlistan, gör inget"
 
 #: misc/scripts/add-repo.sh:107
 msgid "Do you want to add %b to the repo list?"
-msgstr ""
+msgstr "Vill du lägga till %b i arkivlistan?"
 
 #: misc/scripts/add-repo.sh:112
 msgid "If the URL is a private repo, edit %b"
-msgstr ""
+msgstr "Om webbadressen går till ett privat arkiv, redigera %b"
 
 #: misc/scripts/add-repo.sh:113
 msgid "packagelist file not found"
-msgstr ""
+msgstr "Paketlistfilen hittades inte"
 
 #: misc/scripts/add-repo.sh:142
 msgid "Do you want to remove %b from the repo list?"
-msgstr ""
+msgstr "Vill du ta bort %b från arkivlistan?"
 
 #: misc/scripts/add-repo.sh:154
 msgid "The repo list has been updated"
-msgstr ""
+msgstr "Arkivlistan har uppdaterats"
 
 #: misc/scripts/build.sh:29
 msgid "Could not find version-constraints"
-msgstr ""
+msgstr "version-constraints kunde inte hittas"
 
 #: misc/scripts/build.sh:35 misc/scripts/upgrade.sh:41
 msgid "Could not find srcinfo.sh"
-msgstr ""
+msgstr "srcinfo.sh kunde inte hittas"
 
 #: misc/scripts/build.sh:95 misc/scripts/build.sh:100
 #: misc/scripts/fetch-sources.sh:743 misc/scripts/fetch-sources.sh:756
 #: misc/scripts/package.sh:233
 msgid "%b [required]"
-msgstr ""
+msgstr "%b [krävs]"
 
 #: misc/scripts/build.sh:107 misc/scripts/fetch-sources.sh:750
 msgid "%b [remote]"
-msgstr ""
+msgstr "%b [fjärr]"
 
 #: misc/scripts/build.sh:109 misc/scripts/fetch-sources.sh:752
 #: misc/scripts/package.sh:228
 msgid "%b [installed]"
-msgstr ""
+msgstr "%b [installerat]"
 
 #: misc/scripts/build.sh:156 misc/scripts/build.sh:176
 #: misc/scripts/fetch-sources.sh:780 misc/scripts/fetch-sources.sh:814
 msgid "%b does not exist in apt repositories"
-msgstr ""
+msgstr "%b finns inte i apt-arkiven"
 
 #: misc/scripts/build.sh:160 misc/scripts/build.sh:180
 #: misc/scripts/fetch-sources.sh:818
 msgid "%b version(s) cannot be satisfied"
-msgstr ""
+msgstr "Versionskraven för %b kan inte uppfyllas"
 
 #: misc/scripts/build.sh:172
 msgid "Optional dependencies"
-msgstr ""
+msgstr "Valfria beroenden"
 
 #: misc/scripts/build.sh:207
 msgid "%b has exceeded the maximum number of optional dependencies. Skipping"
-msgstr ""
+msgstr "%b har överskridit maximalt antal valfria beroenden. Hoppar över"
 
 #: misc/scripts/build.sh:217 misc/scripts/package-base.sh:150
 msgid "Selecting packages %b"
-msgstr ""
+msgstr "Väljer paket %b"
 
 #: misc/scripts/build.sh:236
 msgid "Checking apt dependencies"
-msgstr ""
+msgstr "Kontrollerar apt-beroenden"
 
 #: misc/scripts/build.sh:316 misc/scripts/build.sh:319
 msgid "Packing %s"
-msgstr ""
+msgstr "Packar %s"
 
 #: misc/scripts/build.sh:324
 msgid "Compressing"
-msgstr ""
+msgstr "Komprimerar"
 
 #: misc/scripts/build.sh:349
 msgid "Packaging %b as %b"
-msgstr ""
+msgstr "Paketerar %b som %b"
 
 #: misc/scripts/build.sh:351 misc/scripts/package-base.sh:159
 msgid "Packaging %b"
-msgstr ""
+msgstr "Paketerar %b"
 
 #: misc/scripts/build.sh:578
 msgid "Empty key... Skipping"
-msgstr ""
+msgstr "Tom nyckel... Hoppar över"
 
 #: misc/scripts/build.sh:584
 msgid "'%s' cannot contain empty path... Skipping"
-msgstr ""
+msgstr "”%s” får inte innehålla en tom sökväg... Hoppar över"
 
 #: misc/scripts/build.sh:588 misc/scripts/build.sh:596
 msgid "'%s' cannot contain path starting with '/'... Skipping"
-msgstr ""
+msgstr "”%s” får inte innehålla en sökväg som börjar med ”/”... Hoppar över"
 
 #: misc/scripts/build.sh:591
 msgid "'%s' is inside the package... Skipping"
-msgstr ""
+msgstr "”%s” finns inuti paketet... Hoppar över"
 
 #: misc/scripts/build.sh:669
 msgid "Failed to install %s deb"
-msgstr ""
+msgstr "Det gick inte att installera deb-paketet %s"
 
 #: misc/scripts/build.sh:694
 msgid "Package built at %b"
-msgstr ""
+msgstr "Paketet byggdes i %b"
 
 #: misc/scripts/build.sh:696 misc/scripts/package.sh:108
 msgid "Moving %b to %b"
-msgstr ""
+msgstr "Flyttar %b till %b"
 
 #: misc/scripts/build.sh:713
 msgid "Repacking %b"
-msgstr ""
+msgstr "Paketerar om %b"
 
 #: misc/scripts/bwrap.sh:127
 msgid "Running %s"
-msgstr ""
+msgstr "Kör %s"
 
 #: misc/scripts/checks.sh:33 misc/scripts/checks.sh:127
 #: misc/scripts/checks.sh:175 misc/scripts/checks.sh:228
 #: misc/scripts/checks.sh:545
 msgid "Package does not contain '%s'"
-msgstr ""
+msgstr "Paketet innehåller inte ”%s”"
 
 #: misc/scripts/checks.sh:38
 msgid "%s: '%s' must be at least two characters long"
-msgstr ""
+msgstr "%s: ”%s” måste vara minst två tecken långt"
 
 #: misc/scripts/checks.sh:43
 msgid "%s: '%s' must start with an alphanumeric character"
-msgstr ""
+msgstr "%s: ”%s” måste börja med ett alfanumeriskt tecken"
 
 #: misc/scripts/checks.sh:47
 msgid "%s: '%s' contains uppercase characters"
-msgstr ""
+msgstr "%s: ”%s” innehåller stora bokstäver"
 
 #: misc/scripts/checks.sh:51
 msgid ""
 "%s: '%s' contains characters that are not lowercase, digits, minus, or "
 "periods"
 msgstr ""
+"%s: ”%s” innehåller andra tecken än små bokstäver, siffror, bindestreck "
+"eller punkter"
 
 #: misc/scripts/checks.sh:61
 msgid "Deb package does not contain gives"
-msgstr ""
+msgstr "Deb-paketet innehåller inte gives"
 
 #: misc/scripts/checks.sh:67
 msgid "'%s' must be at least two characters long"
-msgstr ""
+msgstr "”%s” måste vara minst två tecken långt"
 
 #: misc/scripts/checks.sh:72
 msgid "'%s' must start with an alphanumeric character"
-msgstr ""
+msgstr "”%s” måste börja med ett alfanumeriskt tecken"
 
 #: misc/scripts/checks.sh:76
 msgid "'%s' contains uppercase characters"
-msgstr ""
+msgstr "”%s” innehåller stora bokstäver"
 
 #: misc/scripts/checks.sh:80
 msgid ""
 "'%s' contains characters that are not lowercase, digits, minus, or periods"
 msgstr ""
+"”%s” innehåller andra tecken än små bokstäver, siffror, bindestreck eller "
+"punkter"
 
 #: misc/scripts/checks.sh:92 misc/scripts/checks.sh:107
 #: misc/scripts/checks.sh:614
 msgid "'%s' is empty"
-msgstr ""
+msgstr "”%s” är tomt"
 
 #: misc/scripts/checks.sh:123
 msgid ""
 "'%s' must contain only alphanumerics and the characters . + - ~ and should "
 "start with a digit"
 msgstr ""
+"”%s” får bara innehålla alfanumeriska tecken och . + - ~ samt bör börja med "
+"en siffra"
 
 #: misc/scripts/checks.sh:144
 msgid ".deb files can only be provided as a singular '%s'"
-msgstr ""
+msgstr ".deb-filer kan bara anges som ett enda ”%s”"
 
 #: misc/scripts/checks.sh:237
 msgid "Package does not have a maintainer. Please be advised"
-msgstr ""
+msgstr "Paketet saknar underhållare. Observera detta"
 
 #: misc/scripts/checks.sh:282 misc/scripts/checks.sh:325
 #: misc/scripts/checks.sh:368 misc/scripts/checks.sh:493
 #: misc/scripts/checks.sh:516 misc/scripts/checks.sh:550
 #: misc/scripts/checks.sh:587 misc/scripts/checks.sh:636
 msgid "'%s' index '%s' cannot be empty"
-msgstr ""
+msgstr "Indexet ”%s” för ”%s” får inte vara tomt"
 
 #: misc/scripts/checks.sh:286 misc/scripts/checks.sh:290
 msgid "'%s' index '%s' is not formatted correctly"
-msgstr ""
+msgstr "Indexet ”%s” för ”%s” har felaktigt format"
 
 #: misc/scripts/checks.sh:373
 msgid "'%s' is already used as a field in pacstall"
-msgstr ""
+msgstr "”%s” används redan som fält i Pacstall"
 
 #: misc/scripts/checks.sh:376
 msgid "'%s' custom field cannot contain a space in field name"
-msgstr ""
+msgstr "Det anpassade fältet ”%s” får inte innehålla blanksteg i fältnamnet"
 
 #: misc/scripts/checks.sh:379
 msgid "'%s' custom field cannot contain a number in field name"
-msgstr ""
+msgstr "Det anpassade fältet ”%s” får inte innehålla siffror i fältnamnet"
 
 #: misc/scripts/checks.sh:382
 msgid ""
 "'%s' custom field must capitalize only the first letter of each word in "
 "field name"
 msgstr ""
+"Det anpassade fältet ”%s” måste ha stor bokstav enbart i början av varje ord "
+"i fältnamnet"
 
 #: misc/scripts/checks.sh:385
 msgid "'%s' custom field cannot start or end with a hyphen"
-msgstr ""
+msgstr "Det anpassade fältet ”%s” får inte börja eller sluta med bindestreck"
 
 #: misc/scripts/checks.sh:410 misc/scripts/checks.sh:435
 #: misc/scripts/checks.sh:443
 msgid "Only one checksum method can be provided for hashes"
-msgstr ""
+msgstr "Bara en kontrollsummemetod kan anges för hashvärden"
 
 #: misc/scripts/checks.sh:471 misc/scripts/checks.sh:601
 msgid "'%s' is improperly formatted"
-msgstr ""
+msgstr "”%s” har felaktigt format"
 
 #: misc/scripts/checks.sh:486 misc/scripts/checks.sh:509
 msgid "'%s' and '%s' indices cannot both be provided"
-msgstr ""
+msgstr "Indexen ”%s” och ”%s” får inte båda anges"
 
 #: misc/scripts/checks.sh:501 misc/scripts/checks.sh:524
 msgid "'%s' index '%s' is improperly formatted"
-msgstr ""
+msgstr "Indexet ”%s” för ”%s” har felaktigt format"
 
 #: misc/scripts/checks.sh:561
 msgid "'%s' is not a valid architecture"
-msgstr ""
+msgstr "”%s” är inte en giltig arkitektur"
 
 #: misc/scripts/checks.sh:574
 msgid "cannot use both Debian and Arch style naming in '%s' array"
-msgstr ""
+msgstr "Debian- och Arch-namngivning kan inte blandas i matrisen ”%s”"
 
 #: misc/scripts/checks.sh:617
 msgid "'%s' must be either: '%s', '%s', '%s', '%s', or '%s'"
-msgstr ""
+msgstr "”%s” måste vara antingen ”%s”, ”%s”, ”%s”, ”%s” eller ”%s”"
 
 #: misc/scripts/checks.sh:642
 msgid "'%s' is not a valid license"
-msgstr ""
+msgstr "”%s” är inte en giltig licens"
 
 #: misc/scripts/checks.sh:656
 msgid "'%s' must be prefixed with a constraint (<=|>=|=|<|>)"
-msgstr ""
+msgstr "”%s” måste föregås av en begränsning (<=|>=|=|<|>)"
 
 #: misc/scripts/fetch-sources.sh:29
 msgid "Could not find build.sh"
-msgstr ""
+msgstr "build.sh kunde inte hittas"
 
 #: misc/scripts/fetch-sources.sh:190
 msgid "Hashes do not match (with method %s)"
-msgstr ""
+msgstr "Hashvärdena matchar inte (med metoden %s)"
 
 #: misc/scripts/fetch-sources.sh:191
 msgid "Got:      %b"
-msgstr ""
+msgstr "Fick:      %b"
 
 #: misc/scripts/fetch-sources.sh:192
 msgid "Expected: %b"
-msgstr ""
+msgstr "Förväntade: %b"
 
 #: misc/scripts/fetch-sources.sh:201
 msgid "Failed to download package"
-msgstr ""
+msgstr "Det gick inte att hämta paketet"
 
 #: misc/scripts/fetch-sources.sh:211
 msgid "Could not enter into the main directory %b"
-msgstr ""
+msgstr "Det gick inte att gå in i huvudkatalogen %b"
 
 #: misc/scripts/fetch-sources.sh:224
 msgid "Cloning %b from branch %b"
-msgstr ""
+msgstr "Klonar %b från grenen %b"
 
 #: misc/scripts/fetch-sources.sh:227
 msgid "Cloning %b from tag %b"
-msgstr ""
+msgstr "Klonar %b från taggen %b"
 
 #: misc/scripts/fetch-sources.sh:232
 msgid "Cloning %b with no blobs"
-msgstr ""
+msgstr "Klonar %b utan blobbar"
 
 #: misc/scripts/fetch-sources.sh:235
 msgid "Cloning %b from %b"
-msgstr ""
+msgstr "Klonar %b från %b"
 
 #: misc/scripts/fetch-sources.sh:243
 msgid "Could not enter into the cloned git repository"
-msgstr ""
+msgstr "Det gick inte att gå in i det klonade git-arkivet"
 
 #: misc/scripts/fetch-sources.sh:247
 msgid "Fetching commit %b"
-msgstr ""
+msgstr "Hämtar incheckningen %b"
 
 #: misc/scripts/fetch-sources.sh:261
 msgid "Not cloning submodules for %b"
-msgstr ""
+msgstr "Klonar inte undermoduler för %b"
 
 #: misc/scripts/fetch-sources.sh:267
 msgid "Checking integrity of %b"
-msgstr ""
+msgstr "Kontrollerar integriteten för %b"
 
 #: misc/scripts/fetch-sources.sh:268
 msgid "Could not check integrity of cloned git repository"
-msgstr ""
+msgstr "Det gick inte att kontrollera det klonade git-arkivets integritet"
 
 #: misc/scripts/fetch-sources.sh:273 misc/scripts/fetch-sources.sh:277
 msgid "Cloned git repository does not match upstream hash"
-msgstr ""
+msgstr "Det klonade git-arkivet matchar inte uppströms hashvärde"
 
 #: misc/scripts/fetch-sources.sh:287
 msgid "Downloading %b"
-msgstr ""
+msgstr "Hämtar %b"
 
 #: misc/scripts/fetch-sources.sh:295
 msgid "Checking hash %b[%b...%b]"
-msgstr ""
+msgstr "Kontrollerar hashvärdet %b[%b...%b]"
 
 #: misc/scripts/fetch-sources.sh:311
 msgid "Extracting %b"
-msgstr ""
+msgstr "Extraherar %b"
 
 #: misc/scripts/fetch-sources.sh:354 misc/scripts/fetch-sources.sh:361
 #: misc/scripts/fetch-sources.sh:375 misc/scripts/fetch-sources.sh:382
 msgid "Running %s hook"
-msgstr ""
+msgstr "Kör kroken %s"
 
 #: misc/scripts/fetch-sources.sh:357 misc/scripts/fetch-sources.sh:364
 #: misc/scripts/fetch-sources.sh:378 misc/scripts/fetch-sources.sh:385
 msgid "Could not run %s hook successfully"
-msgstr ""
+msgstr "Det gick inte att köra kroken %s"
 
 #: misc/scripts/fetch-sources.sh:373 misc/scripts/package.sh:409
 msgid "Performing post install operations"
-msgstr ""
+msgstr "Utför åtgärder efter installationen"
 
 #: misc/scripts/fetch-sources.sh:389 misc/scripts/package.sh:410
 msgid "Storing pacscript"
-msgstr ""
+msgstr "Lagrar pacscript"
 
 #: misc/scripts/fetch-sources.sh:393
 msgid "Could not enter into %b"
-msgstr ""
+msgstr "Det gick inte att gå in i %b"
 
 #: misc/scripts/fetch-sources.sh:400 misc/scripts/package.sh:424
 msgid "Done installing %b"
-msgstr ""
+msgstr "Installationen av %b är klar"
 
 #: misc/scripts/fetch-sources.sh:404
 msgid "Failed to install the package"
-msgstr ""
+msgstr "Det gick inte att installera paketet"
 
 #: misc/scripts/fetch-sources.sh:413
 msgid "Copying local archive %b"
-msgstr ""
+msgstr "Kopierar det lokala arkivet %b"
 
 #: misc/scripts/fetch-sources.sh:620 misc/scripts/fetch-sources.sh:673
 #: misc/scripts/fetch-sources.sh:684 misc/scripts/fetch-sources.sh:694
 #: misc/scripts/fetch-sources.sh:728
 msgid "This Pacscript does not work on %b"
-msgstr ""
+msgstr "Detta pacscript fungerar inte på %b"
 
 #: misc/scripts/fetch-sources.sh:671 misc/scripts/fetch-sources.sh:682
 #: misc/scripts/fetch-sources.sh:692
 msgid "This Pacscript does not work on %b: %b"
-msgstr ""
+msgstr "Detta pacscript fungerar inte på %b: %b"
 
 #: misc/scripts/fetch-sources.sh:716
 msgid "This package is for %b, which is a foreign architecture"
-msgstr ""
+msgstr "Det här paketet är för %b, som är en annan arkitektur"
 
 #: misc/scripts/fetch-sources.sh:765
 msgid "Checking build dependencies"
-msgstr ""
+msgstr "Kontrollerar byggberoenden"
 
 #: misc/scripts/fetch-sources.sh:785
 msgid "%b versions cannot be satisfied"
-msgstr ""
+msgstr "Versionskraven för %b kan inte uppfyllas"
 
 #: misc/scripts/fetch-sources.sh:787
 msgid "%b version cannot be satisfied"
-msgstr ""
+msgstr "Versionskravet för %b kan inte uppfyllas"
 
 #: misc/scripts/fetch-sources.sh:799
 msgid "Checking check dependencies"
-msgstr ""
+msgstr "Kontrollerar testberoenden"
 
 #: misc/scripts/fetch-sources.sh:840
 msgid "Creating build dependency/conflicts dummy package"
-msgstr ""
+msgstr "Skapar ett platshållarpaket för byggberoenden och konflikter"
 
 #: misc/scripts/fetch-sources.sh:855
 msgid "Failed to install build or check dependencies"
-msgstr ""
+msgstr "Det gick inte att installera bygg- eller testberoenden"
 
 #: misc/scripts/fetch-sources.sh:953
 msgid "Kernel version constraint for this Pacscript not satisfied: %b"
-msgstr ""
+msgstr "Kärnversionskravet för detta pacscript är inte uppfyllt: %b"
 
 #: misc/scripts/get-pacscript.sh:33
 msgid "Run '%b'"
-msgstr ""
+msgstr "Kör ”%b”"
 
 #: misc/scripts/get-pacscript.sh:38 misc/scripts/upgrade.sh:282
 msgid "Could not enter %s"
-msgstr ""
+msgstr "Det gick inte att gå in i %s"
 
 #: misc/scripts/get-pacscript.sh:49 misc/scripts/get-pacscript.sh:57
 msgid "Could not download %s"
-msgstr ""
+msgstr "Det gick inte att hämta %s"
 
 #: misc/scripts/manage-repo.sh:169
 msgid "'%s' valid types are: '%s', '%s'"
-msgstr ""
+msgstr "Giltiga typer för ”%s” är ”%s” och ”%s”"
 
 #: misc/scripts/manage-repo.sh:185
 msgid "'%s' valid types are: '%s', '%s', '%s'"
-msgstr ""
+msgstr "Giltiga typer för ”%s” är ”%s”, ”%s” och ”%s”"
 
 #: misc/scripts/package-base.sh:29
 msgid "Could not find checks.sh"
-msgstr ""
+msgstr "checks.sh kunde inte hittas"
 
 #: misc/scripts/package-base.sh:35 misc/scripts/upgrade.sh:35
 msgid "Could not find fetch-sources.sh"
-msgstr ""
+msgstr "fetch-sources.sh kunde inte hittas"
 
 #: misc/scripts/package-base.sh:42
 msgid "Interrupted, cleaning up"
-msgstr ""
+msgstr "Avbrutet, städar upp"
 
 #: misc/scripts/package-base.sh:103
 msgid "Found pkgbase: %b"
-msgstr ""
+msgstr "Hittade pkgbase: %b"
 
 #: misc/scripts/package-base.sh:129
 msgid "%b has exceeded the maximum number of packages to build. Skipping"
-msgstr ""
+msgstr "%b har överskridit maximalt antal paket att bygga. Hoppar över"
 
 #: misc/scripts/package-base.sh:209
 msgid "%b is not an integer. Falling back to 1"
-msgstr ""
+msgstr "%b är inte ett heltal. Använder 1 i stället"
 
 #: misc/scripts/package-base.sh:218
 msgid "(%b) Do you want to view/edit the pacscript?"
-msgstr ""
+msgstr "(%b) Vill du visa eller redigera pacscript?"
 
 #: misc/scripts/package-base.sh:231
 msgid "Editor not found, falling back to '%s'"
-msgstr ""
+msgstr "Redigeraren hittades inte, använder ”%s” i stället"
 
 #: misc/scripts/package-base.sh:236
 msgid "Sourcing pacscript"
-msgstr ""
+msgstr "Läser in pacscript"
 
 #: misc/scripts/package-base.sh:265
 msgid "Could not source pacscript"
-msgstr ""
+msgstr "Det gick inte att läsa in pacscript"
 
 #: misc/scripts/package.sh:28
 msgid "This package will connect to the internet during its build process."
-msgstr ""
+msgstr "Det här paketet ansluter till internet under bygget."
 
 #: misc/scripts/package.sh:56
 msgid ""
 "The package %b is masking %b. By installing the masked package, you may "
 "cause damage to your operating system"
 msgstr ""
+"Paketet %b maskerar %b. Om du installerar det maskerade paketet kan "
+"operativsystemet skadas"
 
 #: misc/scripts/package.sh:59
 msgid ""
 "Somehow, '%s' found masked packages that match the package you want to "
 "install, but '%s' could not find it. Report this upstream"
 msgstr ""
+"”%s” hittade på något sätt maskerade paket som matchar paketet du vill "
+"installera, men ”%s” kunde inte hitta det. Rapportera detta till "
+"uppströmsprojektet"
 
 #: misc/scripts/package.sh:105
 msgid "Failed to download '%s'"
-msgstr ""
+msgstr "Det gick inte att hämta ”%s”"
 
 #: misc/scripts/package.sh:116
 msgid ""
 "This package has '%s', meaning once this is installed, it should be assumed "
 "to be unremovable. Do you want to continue?"
 msgstr ""
+"Det här paketet har ”%s”, vilket innebär att det bör betraktas som omöjligt "
+"att ta bort efter installationen. Vill du fortsätta?"
 
 #: misc/scripts/package.sh:135
 msgid "Reinstalling '%s'"
-msgstr ""
+msgstr "Installerar om ”%s”"
 
 #: misc/scripts/package.sh:146
 msgid "This script replaces %s. Do you want to proceed?"
-msgstr ""
+msgstr "Det här skriptet ersätter %s. Vill du fortsätta?"
 
 #: misc/scripts/package.sh:162
 msgid "%b conflicts with %s, which is currently installed by apt"
-msgstr ""
+msgstr "%b står i konflikt med %s, som för närvarande är installerat av apt"
 
 #: misc/scripts/package.sh:163 misc/scripts/package.sh:185
 msgid "Remove the apt package by running '%b'"
-msgstr ""
+msgstr "Ta bort apt-paketet genom att köra ”%b”"
 
 #: misc/scripts/package.sh:170
 msgid "%b conflicts with %s, which is currently installed by pacstall"
 msgstr ""
+"%b står i konflikt med %s, som för närvarande är installerat av Pacstall"
 
 #: misc/scripts/package.sh:171 misc/scripts/package.sh:192
 msgid "Remove the pacstall package by running '%b'"
-msgstr ""
+msgstr "Ta bort Pacstall-paketet genom att köra ”%b”"
 
 #: misc/scripts/package.sh:184
 msgid "%b breaks %s, which is currently installed by apt"
-msgstr ""
+msgstr "%b gör %s oanvändbart, som för närvarande är installerat av apt"
 
 #: misc/scripts/package.sh:191
 msgid "%b breaks %s, which is currently installed by pacstall"
-msgstr ""
+msgstr "%b gör %s oanvändbart, som för närvarande är installerat av Pacstall"
 
 #: misc/scripts/package.sh:202
 msgid "Checking pacstall dependencies"
-msgstr ""
+msgstr "Kontrollerar Pacstall-beroenden"
 
 #: misc/scripts/package.sh:221
 msgid "%b [update]"
-msgstr ""
+msgstr "%b [uppdatera]"
 
 #: misc/scripts/package.sh:223 misc/scripts/package.sh:234
 msgid "Failed to install dependency (%s from %s)"
-msgstr ""
+msgstr "Det gick inte att installera beroendet (%s från %s)"
 
 #: misc/scripts/package.sh:248
 msgid "%s is associated with multiple source entries"
-msgstr ""
+msgstr "%s är associerat med flera källposter"
 
 #: misc/scripts/package.sh:282
 msgid "Retrieving packages"
-msgstr ""
+msgstr "Hämtar paket"
 
 #: misc/scripts/package.sh:384
 msgid "Running functions"
-msgstr ""
+msgstr "Kör funktioner"
 
 #: misc/scripts/package.sh:389
 msgid "Could not %s %s properly"
-msgstr ""
+msgstr "Det gick inte att %s %s korrekt"
 
 #: misc/scripts/quality-assurance.sh:49
 msgid "%b is not a valid provider!"
-msgstr ""
+msgstr "%b är inte en giltig leverantör!"
 
 #: misc/scripts/quality-assurance.sh:50
 msgid "available providers are: '%s'"
-msgstr ""
+msgstr "Tillgängliga leverantörer är ”%s”:"
 
 #: misc/scripts/quality-assurance.sh:59
 msgid "Returning %b backup"
-msgstr ""
+msgstr "Återställer säkerhetskopian %b"
 
 #: misc/scripts/quality-assurance.sh:68
 msgid "'%s' and '%s' cannot be empty!"
-msgstr ""
+msgstr "”%s” och ”%s” får inte vara tomma!"
 
 #: misc/scripts/quality-assurance.sh:69
 msgid "use the syntax: %b"
-msgstr ""
+msgstr "Använd syntaxen: %b"
 
 #: misc/scripts/quality-assurance.sh:74
 msgid "Backing up %b"
-msgstr ""
+msgstr "Säkerhetskopierar %b"
 
 #: misc/scripts/quality-assurance.sh:77
 msgid "Installing %b"
-msgstr ""
+msgstr "Installerar %b"
 
 #: misc/scripts/query-info.sh:99
 msgid "Key '%s' does not exist"
-msgstr ""
+msgstr "Nyckeln ”%s” finns inte"
 
 #: misc/scripts/remove.sh:29 misc/scripts/remove.sh:34
 msgid "%s is not installed"
-msgstr ""
+msgstr "%s är inte installerat"
 
 #: misc/scripts/search.sh:256 misc/scripts/search.sh:258
 #: misc/scripts/search.sh:290
 msgid "There is no package with the name %b in the repo %b"
-msgstr ""
+msgstr "Det finns inget paket med namnet %b i arkivet %b"
 
 #: misc/scripts/search.sh:306
 msgid "%b is not on your repo list or does not exist"
-msgstr ""
+msgstr "%b finns inte i din arkivlista eller finns inte"
 
 #: misc/scripts/search.sh:361 misc/scripts/search.sh:444
 #: misc/scripts/search.sh:475
 msgid "There is no package with the name %b"
-msgstr ""
+msgstr "Det finns inget paket med namnet %b"
 
 #: misc/scripts/search.sh:379
 msgid "Add %s to the local repo absolute path on %b"
-msgstr ""
+msgstr "Lägg till %s i den absoluta sökvägen till det lokala arkivet på %b"
 
 #: misc/scripts/search.sh:383
 msgid "Replace '~' with the full home path on %b"
-msgstr ""
+msgstr "Ersätt ”~” med hela sökvägen till hemkatalogen på %b"
 
 #: misc/scripts/search.sh:389
 msgid "Pacstall repo line improperly formatted: %b"
-msgstr ""
+msgstr "Arkivraden i Pacstall har felaktigt format: %b"
 
 #: misc/scripts/search.sh:390 misc/scripts/search.sh:395
 msgid "You can remove or fix the URL by editing %b"
-msgstr ""
+msgstr "Du kan ta bort eller rätta webbadressen genom att redigera %b"
 
 #: misc/scripts/search.sh:394
 msgid "Cannot connect to Pacstall repo: %b"
-msgstr ""
+msgstr "Det går inte att ansluta till Pacstall-arkivet: %b"
 
 #: misc/scripts/search.sh:505
 msgid "%bDo you want to %s %b from the official repo?"
-msgstr ""
+msgstr "%bVill du %s %b från det officiella arkivet?"
 
 #: misc/scripts/search.sh:523
 msgid "%bDo you want to %s %b from the repo %b?"
-msgstr ""
+msgstr "%bVill du %s %b från arkivet %b?"
 
 #: misc/scripts/update.sh:73
 msgid "Invalid URL"
-msgstr ""
+msgstr "Ogiltig webbadress"
 
 #: misc/scripts/update.sh:74
 msgid "Confirm that '%b' is valid"
-msgstr ""
+msgstr "Bekräfta att ”%b” är giltigt"
 
 #: misc/scripts/update.sh:79
 msgid "Fetching translation list"
-msgstr ""
+msgstr "Hämtar översättningslistan"
 
 #: misc/scripts/update.sh:82
 msgid "Updating directories"
-msgstr ""
+msgstr "Uppdaterar kataloger"
 
 #: misc/scripts/update.sh:90
 msgid "Checking dependencies"
-msgstr ""
+msgstr "Kontrollerar beroenden"
 
 #: misc/scripts/update.sh:118
 msgid "Pulling scripts from GitHub"
-msgstr ""
+msgstr "Hämtar skript från GitHub"
 
 #: misc/scripts/update.sh:142
 msgid "Rebuilding translations"
-msgstr ""
+msgstr "Bygger om översättningar"
 
 #: misc/scripts/update.sh:147
 msgid "Rebuilding manpages"
-msgstr ""
+msgstr "Bygger om manualsidor"
 
 #: misc/scripts/update.sh:151
 msgid "Making scripts executable"
-msgstr ""
+msgstr "Gör skript körbara"
 
 #: misc/scripts/upgrade.sh:29
 msgid "Could not load dep-tree.sh"
-msgstr ""
+msgstr "Det gick inte att läsa in dep-tree.sh"
 
 #: misc/scripts/upgrade.sh:107
 msgid "Checking for updates"
-msgstr ""
+msgstr "Söker efter uppdateringar"
 
 #: misc/scripts/upgrade.sh:112 misc/scripts/upgrade.sh:259
 msgid "Nothing to upgrade"
-msgstr ""
+msgstr "Inget behöver uppgraderas"
 
 #: misc/scripts/upgrade.sh:115
 msgid "Building dependency tree"
-msgstr ""
+msgstr "Bygger beroendeträdet"
 
 #: misc/scripts/upgrade.sh:126
 msgid "Checking versions"
-msgstr ""
+msgstr "Kontrollerar versioner"
 
 #: misc/scripts/upgrade.sh:199
 msgid "Package %b is not on %b anymore"
-msgstr ""
+msgstr "Paketet %b finns inte längre på %b"
 
 #: misc/scripts/upgrade.sh:262
 msgid "Packages can be upgraded"
-msgstr ""
+msgstr "Paket kan uppgraderas"
 
 #: misc/scripts/upgrade.sh:287
 msgid "Do you want to upgrade %b?"
-msgstr ""
+msgstr "Vill du uppgradera %b?"
