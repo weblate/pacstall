@@ -1,8 +1,7 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-07-16 04:01+0000\n"
-"Last-Translator: reducedradius "
-"<137701630+flytothehighest@users.noreply.github.com>\n"
+"PO-Revision-Date: 2026-12-30 04:51+0000\n"
+"Last-Translator: ZOU Hetai <jxncted@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "pacstall/pacstall/zh_SIMPLIFIED/>\n"
 "Language: zh_SIMPLIFIED\n"
@@ -10,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: pacstall:54 misc/scripts/checks.sh:95 misc/scripts/checks.sh:110
 msgid "'%s' must be an unsigned integer"
@@ -95,7 +94,7 @@ msgstr "%s不存在"
 
 #: pacstall:1024
 msgid "Payload not found"
-msgstr "未找到有效HTTP数据"
+msgstr "未找到请求体"
 
 #: pacstall:1037 pacstall:1084 pacstall:1124 pacstall:1252 pacstall:1329
 #: pacstall:1366
@@ -623,10 +622,8 @@ msgstr "此Pacscript无法在 %b 上运行"
 
 #: misc/scripts/fetch-sources.sh:671 misc/scripts/fetch-sources.sh:682
 #: misc/scripts/fetch-sources.sh:692
-#, fuzzy
-#| msgid "This Pacscript does not work on %b"
 msgid "This Pacscript does not work on %b: %b"
-msgstr "此Pacscript无法在 %b 上运行"
+msgstr "此Pacscript无法在 %b 上运行: %b"
 
 #: misc/scripts/fetch-sources.sh:716
 msgid "This package is for %b, which is a foreign architecture"
@@ -713,7 +710,6 @@ msgid "Editor not found, falling back to '%s'"
 msgstr "未找到编辑器，将回退使用'%s'"
 
 #: misc/scripts/package-base.sh:236
-#, fuzzy
 msgid "Sourcing pacscript"
 msgstr "寻找pacscript脚本中"
 
@@ -871,7 +867,6 @@ msgid "Replace '~' with the full home path on %b"
 msgstr "将 '~' 替代为 %b 所在的完整主路径"
 
 #: misc/scripts/search.sh:389
-#, fuzzy
 msgid "Pacstall repo line improperly formatted: %b"
 msgstr "此Pacstall仓库中的该行格式错误: %b"
 
