@@ -1,8 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-30 04:51+0000\n"
-"Last-Translator: Larm Kai Xian <lkaixian91@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: M0n1kk4 <m0n1kk4@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "pacstall/pacstall/zh_SIMPLIFIED/>\n"
 "Language: zh_SIMPLIFIED\n"
@@ -869,7 +868,7 @@ msgstr "将 '~' 替代为 %b 所在的完整主路径"
 
 #: misc/scripts/search.sh:389
 msgid "Pacstall repo line improperly formatted: %b"
-msgstr "此Pacstall仓库中的该行格式错误: %b"
+msgstr "Pacstall 源行格式不正确：%b"
 
 #: misc/scripts/search.sh:390 misc/scripts/search.sh:395
 msgid "You can remove or fix the URL by editing %b"
