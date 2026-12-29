@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-30 04:51+0000\n"
-"Last-Translator: tranquil-tr0 <tranquil-tr0@users.noreply.hosted.weblate.org>"
+"Last-Translator: Larm Kai Xian <lkaixian91@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "pacstall/pacstall/zh_SIMPLIFIED/>\n"
@@ -507,7 +507,7 @@ msgstr "'%s' 必须以某种约束条件作为前缀(<=|>=|=|<|>)"
 
 #: misc/scripts/fetch-sources.sh:29
 msgid "Could not find build.sh"
-msgstr "找不到此 build.sh"
+msgstr "找不到 build.sh"
 
 #: misc/scripts/fetch-sources.sh:190
 msgid "Hashes do not match (with method %s)"
@@ -523,19 +523,19 @@ msgstr "预期值: %b"
 
 #: misc/scripts/fetch-sources.sh:201
 msgid "Failed to download package"
-msgstr "无法下载此软件包"
+msgstr "软件包下载失败"
 
 #: misc/scripts/fetch-sources.sh:211
 msgid "Could not enter into the main directory %b"
-msgstr "无法进入此 %b 的主目录"
+msgstr "无法进入主目录 %b"
 
 #: misc/scripts/fetch-sources.sh:224
 msgid "Cloning %b from branch %b"
-msgstr "正在从分支 %b 中克隆 %b"
+msgstr "正在从分支 %b 克隆 %b"
 
 #: misc/scripts/fetch-sources.sh:227
 msgid "Cloning %b from tag %b"
-msgstr "正在从标签 %b 中克隆 %b"
+msgstr "正在从标记 %b 克隆 %b"
 
 #: misc/scripts/fetch-sources.sh:232
 msgid "Cloning %b with no blobs"
@@ -543,11 +543,11 @@ msgstr "正在克隆 %b (无 blobs)"
 
 #: misc/scripts/fetch-sources.sh:235
 msgid "Cloning %b from %b"
-msgstr "正在从 %b 中克隆 %b"
+msgstr "正在从 %b 克隆 %b"
 
 #: misc/scripts/fetch-sources.sh:243
 msgid "Could not enter into the cloned git repository"
-msgstr "该已克隆git仓库无法进入"
+msgstr "无法进入已克隆 Git 仓库"
 
 #: misc/scripts/fetch-sources.sh:247
 msgid "Fetching commit %b"
@@ -571,29 +571,29 @@ msgstr "该已克隆git脚本与上游的散列值不匹配"
 
 #: misc/scripts/fetch-sources.sh:287
 msgid "Downloading %b"
-msgstr "此 %b 正在下载中"
+msgstr "正在下载 %b"
 
 #: misc/scripts/fetch-sources.sh:295
 msgid "Checking hash %b[%b...%b]"
-msgstr "检查此 %b[%b...%b]的散列值中"
+msgstr "正在核对散列 %b[%b...%b]"
 
 #: misc/scripts/fetch-sources.sh:311
 msgid "Extracting %b"
-msgstr "解压 %b 中"
+msgstr "正在解压 %b"
 
 #: misc/scripts/fetch-sources.sh:354 misc/scripts/fetch-sources.sh:361
 #: misc/scripts/fetch-sources.sh:375 misc/scripts/fetch-sources.sh:382
 msgid "Running %s hook"
-msgstr "运行此钩子 %s 中"
+msgstr "正在运行 %s 挂钩"
 
 #: misc/scripts/fetch-sources.sh:357 misc/scripts/fetch-sources.sh:364
 #: misc/scripts/fetch-sources.sh:378 misc/scripts/fetch-sources.sh:385
 msgid "Could not run %s hook successfully"
-msgstr "此钩子 %s 无法正常运行"
+msgstr "%s 挂钩不能顺利运行"
 
 #: misc/scripts/fetch-sources.sh:373 misc/scripts/package.sh:409
 msgid "Performing post install operations"
-msgstr "执行善后安装过程中"
+msgstr "正在执行安装后的操作"
 
 #: misc/scripts/fetch-sources.sh:389 misc/scripts/package.sh:410
 msgid "Storing pacscript"
@@ -601,11 +601,11 @@ msgstr "正在储存 pacscript"
 
 #: misc/scripts/fetch-sources.sh:393
 msgid "Could not enter into %b"
-msgstr "无法进入此 %b"
+msgstr "无法进入 %b"
 
 #: misc/scripts/fetch-sources.sh:400 misc/scripts/package.sh:424
 msgid "Done installing %b"
-msgstr "完成安装此 %b"
+msgstr "已完成安装 %b"
 
 #: misc/scripts/fetch-sources.sh:404
 msgid "Failed to install the package"
@@ -613,13 +613,13 @@ msgstr "无法安装该软件包"
 
 #: misc/scripts/fetch-sources.sh:413
 msgid "Copying local archive %b"
-msgstr "正在拷贝此本地档案 %b"
+msgstr "正在拷贝本地存档 %b"
 
 #: misc/scripts/fetch-sources.sh:620 misc/scripts/fetch-sources.sh:673
 #: misc/scripts/fetch-sources.sh:684 misc/scripts/fetch-sources.sh:694
 #: misc/scripts/fetch-sources.sh:728
 msgid "This Pacscript does not work on %b"
-msgstr "此Pacscript无法在 %b 上运行"
+msgstr "该 Pacscript 无法在 %b 运行"
 
 #: misc/scripts/fetch-sources.sh:671 misc/scripts/fetch-sources.sh:682
 #: misc/scripts/fetch-sources.sh:692
@@ -632,7 +632,7 @@ msgstr "此软件包是属于异结构的 %b"
 
 #: misc/scripts/fetch-sources.sh:765
 msgid "Checking build dependencies"
-msgstr "检查构建依赖中"
+msgstr "正在检查构建依赖表"
 
 #: misc/scripts/fetch-sources.sh:785
 msgid "%b versions cannot be satisfied"
@@ -660,15 +660,15 @@ msgstr "此 Pacscript 的内核版本要求未得到满足：%b"
 
 #: misc/scripts/get-pacscript.sh:33
 msgid "Run '%b'"
-msgstr "运行此 '%b'"
+msgstr "运行 '%b'"
 
 #: misc/scripts/get-pacscript.sh:38 misc/scripts/upgrade.sh:282
 msgid "Could not enter %s"
-msgstr "无法进入此 %s"
+msgstr "无法进入 %s"
 
 #: misc/scripts/get-pacscript.sh:49 misc/scripts/get-pacscript.sh:57
 msgid "Could not download %s"
-msgstr "无法下载此 %s"
+msgstr "无法下载 %s"
 
 #: misc/scripts/manage-repo.sh:169
 msgid "'%s' valid types are: '%s', '%s'"
