@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
 "PO-Revision-Date: 2026-12-30 04:51+0000\n"
-"Last-Translator: ZOU Hetai <jxncted@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: tranquil-tr0 <tranquil-tr0@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/"
 "pacstall/pacstall/zh_SIMPLIFIED/>\n"
 "Language: zh_SIMPLIFIED\n"
@@ -424,7 +425,7 @@ msgstr "'%s'为空"
 msgid ""
 "'%s' must contain only alphanumerics and the characters . + - ~ and should "
 "start with a digit"
-msgstr "'%s'必须只包含字母数字及字符 . + - ~ 并且应该以数字开头"
+msgstr "'%s'必须只包含字母数字和字符 . + - ~ 并且应该以数字开头"
 
 #: misc/scripts/checks.sh:144
 msgid ".deb files can only be provided as a singular '%s'"
